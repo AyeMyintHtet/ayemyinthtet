@@ -3,6 +3,8 @@
 **Senior Frontend Developer with full-stack experience**  
 Bangkok, Thailand · Open to full-time and remote opportunities
 
+Currently based in Thailand over 2 years.
+
 I build web applications with React, Next.js, Vue.js, JavaScript, and TypeScript, with backend experience using Node.js, Express.js, and NestJS.
 
 [Email](mailto:ayemyinthtet099@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aye-myint-htet-195616187/) · [Projects](https://github.com/AyeMyintHtet?tab=repositories)
