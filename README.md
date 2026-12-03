@@ -1,4 +1,4 @@
-# Aye Myint Htet
+# Aye Myint Htet @ June-aye
 
 **Senior Frontend Developer with full-stack experience**  
 Bangkok, Thailand · Open to full-time and remote opportunities
